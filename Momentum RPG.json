@@ -6155,7 +6155,7 @@
       {
         "id": "9d4e7f21-6c3a-4b18-8a52-3f81c0e4d912",
         "scriptName": "Momentum · trim old story choices from model history",
-        "findRegex": "/(?:^|\\r?\\n)[ \\t*_]*What will you do\\?[*_ \\t]*\\r?\\n[ \\t]*(?:\\*\\*)?1[.)](?:\\*\\*)?[ \\t]+[^\\r\\n]+\\r?\\n[ \\t]*(?:\\*\\*)?2[.)](?:\\*\\*)?[ \\t]+[^\\r\\n]+\\r?\\n[ \\t]*(?:\\*\\*)?3[.)](?:\\*\\*)?[ \\t]+[^\\r\\n]+(?:\\r?\\n[ \\t]*(?:\\*\\*)?4[.)](?:\\*\\*)?[ \\t]+[^\\r\\n]+)?(?:\\r?\\n[ \\t]*(?:\\*\\*)?5[.)](?:\\*\\*)?[ \\t]+[^\\r\\n]+)?[ \\t\\r\\n]*$/i",
+        "findRegex": "/(?:^|\\r?\\n)[ \\t*_]*What will you do\\?[*_ \\t]*\\r?\\n[ \\t]*(?:\\*\\*)?1[.)](?:\\*\\*)?[ \\t]+[^\\r\\n]+\\r?\\n[ \\t]*(?:\\*\\*)?2[.)](?:\\*\\*)?[ \\t]+[^\\r\\n]+(?:\\r?\\n[ \\t]*(?:\\*\\*)?[3-9][.)](?:\\*\\*)?[ \\t]+[^\\r\\n]+){0,7}[ \\t\\r\\n]*(?=$|<!--|<details\\b)/i",
         "replaceString": "",
         "trimStrings": [],
         "placement": [
@@ -6172,7 +6172,7 @@
       {
         "id": "82d6cf04-14c8-45bb-9dff-81909809aa7e",
         "scriptName": "Momentum · trim old tracker sheets from model history",
-        "findRegex": "/<!--\\s*\\*\\*(?:pc|a-life|npc|location|news|scene)\\*\\*\\s*:[\\s\\S]*?-->\\s*/gi",
+        "findRegex": "/<!--\\s*(?:[-•]\\s+)?\\*\\*\\s*(?:pc|a-?life|npc|location|news|scene)\\s*:?\\s*\\*\\*\\s*:?[\\s\\S]*?-->\\s*/gi",
         "replaceString": "",
         "trimStrings": [],
         "placement": [
