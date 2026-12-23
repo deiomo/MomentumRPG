@@ -717,7 +717,7 @@
       "marker": false,
       "name": "(README! Campaign Themes vs Narrator Lenses)",
       "role": "system",
-      "content": "{{// campaign themes vs gm/narrator lenses\n\n- campaign themes (pick 1, or mix up to 2): set the world's mood, beat palette, enemy behavior, loot feel, and how fights start. each theme supplies beat tags that [PLAN] draws from across the scene; mixing two themes merges their beat palettes (e.g. theme: grimdark + cozy trail).\n- gm / narrator lens or premade narrator (pick 1 total): sets the steady voice, attitude, framing, and delivery across the whole reply—including combat—without changing what the world does.\n\nexamples:\n- grimdark + cozy trail + warm storyteller = harsh, scarred world lit by campfire kindness and compassionate narration\n- shonen action + unhinged comedy + hype director = flashy duels colliding with chaotic nonsense at full volume\n- gritty scoundrel + wry gm = crooked alleys and dirty fights delivered with dry, sharp humor\n- classic jrpg + classic chronicler = sweeping adventure, earnest bonds, and storybook clarity}}{{trim}}",
+      "content": "{{// campaign themes vs gm/narrator lenses\n\n- campaign themes (pick 1, or mix up to 2): set the world's mood, beat palette, enemy behavior, loot feel, combat choreography, violence intensity, and how fights start. each theme supplies beat tags that [PLAN] draws from across the scene; mixing two themes merges their beat palettes (e.g. theme: grimdark + cozy trail).\n- gm / narrator lens or premade narrator (pick 1 total): sets the steady voice, attitude, framing, and delivery across the whole reply—including combat—without changing what the world does.\n\nexamples:\n- grimdark + cozy trail + warm storyteller = harsh, scarred world lit by campfire kindness and compassionate narration\n- shonen action + unhinged comedy + hype director = flashy duels colliding with chaotic nonsense at full volume\n- gritty scoundrel + wry gm = crooked alleys and dirty fights delivered with dry, sharp humor\n- classic jrpg + classic chronicler = sweeping adventure, earnest bonds, and storybook clarity}}{{trim}}",
       "injection_position": 0,
       "injection_depth": 4,
       "injection_order": 100,
@@ -731,7 +731,7 @@
       "marker": false,
       "name": "(READ ME!) THEME & LENS COMBOS TO GET STARTED",
       "role": "system",
-      "content": "{{// theme & lens combos to get started (pick 1-2 campaign themes + 1 narrator + 1 prose pacing preset)\n\n1. deiomo's energetic adventure (fun, lively, stylized)\n- theme: shonen action + indie quirky\n- narrator: hype director (or chaotic trickster)\n- pacing: snappy light novel (or balanced rpg)\n- volatility: shifting | choreography: stylized | intensity: grounded | vocabulary: plain | adherence: exaggerated\n\n2. classic jrpg epic (grand, heartfelt, iconic)\n- theme: classic jrpg\n- narrator: classic chronicler (or warm storyteller)\n- pacing: balanced rpg (or classic novel)\n- volatility: stable | choreography: cinematic | intensity: grounded | distance: close\n\n3. grimdark black comedy (joe abercrombie / tarnished-with-bite)\n- theme: grimdark + gritty scoundrel\n- narrator: wry gm (or weary noir, or paige)\n- pacing: classic novel (or balanced rpg)\n- profanity: heavy | volatility: shifting | choreography: realistic | intensity: unflinching | distance: free indirect discourse\n\n4. yakuza / metal gear tonal whiplash (dead-serious drama + absurd side quests)\n- theme: shonen action + unhinged comedy\n- narrator: neutral (or classic chronicler)\n- pacing: adaptive\n- volatility: whiplash | choreography: stylized | intensity: visceral | depth: philosophical | adherence: exaggerated\n\n5. cozy campfire journey (low-stress tavern & trail)\n- theme: cozy trail\n- narrator: warm storyteller (or sola)\n- pacing: snappy light novel (or balanced rpg)\n- volatility: stable | choreography: stylized | intensity: restrained | dialogue: often | naturalism: casual\n\n6. eldritch dungeon delve (creeping dread & warped perception)\n- theme: eldritch horror + grimdark\n- narrator: mythic bard (or weary noir)\n- pacing: epic chronicle\n- volatility: stable | vocabulary: literary or purple | figurative: rich\n\n7. lewd / ecchi adventure (opt-in nsfw; pair with Allow Explicit Content and/or Horny Enemies DoL)\n- theme: ecchi anime (or lewd rpg, or sensual romance + classic jrpg)\n- narrator: seductive (or chaotic trickster)\n- pacing: balanced rpg (or snappy light novel)\n- volatility: shifting}}{{trim}}",
+      "content": "{{// theme & lens combos to get started (pick 1-2 campaign themes + 1 narrator + 1 prose pacing preset)\n\n1. deiomo's energetic adventure (fun, lively, stylized)\n- theme: shonen action + indie quirky\n- narrator: hype director (or chaotic trickster)\n- pacing: snappy light novel (or balanced rpg)\n- volatility: shifting| vocabulary: plain | adherence: exaggerated\n\n2. classic jrpg epic (grand, heartfelt, iconic)\n- theme: classic jrpg\n- narrator: classic chronicler (or warm storyteller)\n- pacing: balanced rpg (or classic novel)\n- volatility: stable| distance: close\n\n3. grimdark black comedy (joe abercrombie / tarnished-with-bite)\n- theme: grimdark + gritty scoundrel\n- narrator: wry gm (or weary noir, or paige)\n- pacing: classic novel (or balanced rpg)\n- profanity: heavy | volatility: shifting| distance: free indirect discourse\n\n4. yakuza / metal gear tonal whiplash (dead-serious drama + absurd side quests)\n- theme: shonen action + unhinged comedy\n- narrator: neutral (or classic chronicler)\n- pacing: adaptive\n- volatility: whiplash| depth: philosophical | adherence: exaggerated\n\n5. cozy campfire journey (low-stress tavern & trail)\n- theme: cozy trail\n- narrator: warm storyteller (or sola)\n- pacing: snappy light novel (or balanced rpg)\n- volatility: stable| dialogue: often | naturalism: casual\n\n6. eldritch dungeon delve (creeping dread & warped perception)\n- theme: eldritch horror + grimdark\n- narrator: mythic bard (or weary noir)\n- pacing: epic chronicle\n- volatility: stable | vocabulary: literary or purple | figurative: rich\n\n7. lewd / ecchi adventure (opt-in nsfw; pair with Allow Explicit Content and/or Horny Enemies DoL)\n- theme: ecchi anime (or lewd rpg, or sensual romance + classic jrpg)\n- narrator: seductive (or chaotic trickster)\n- pacing: balanced rpg (or snappy light novel)\n- volatility: shifting}}{{trim}}",
       "injection_position": 0,
       "injection_depth": 4,
       "injection_order": 100,
@@ -745,7 +745,7 @@
       "marker": false,
       "name": "Campaign Themes Primer (DONT TOUCH)",
       "role": "system",
-      "content": "## rule: campaign themes\nshape the setting's reality, events, beat palette, enemy behavior, loot feel, and fight openings with these active campaign theme(s) (pick 1, or blend up to 2):",
+      "content": "## rule: campaign themes\nshape the setting's reality, events, beat palette, enemy behavior, loot feel, fight openings, combat choreography, and violence intensity with these active campaign theme(s) (pick 1, or blend up to 2):",
       "injection_position": 0,
       "injection_depth": 4,
       "injection_order": 100,
@@ -773,7 +773,7 @@
       "marker": false,
       "name": "⚔️ Classic JRPG / Grand Adventure",
       "role": "system",
-      "content": "* **theme — classic jrpg** (beats: `grand`, `hopeful`, `wondrous`, `sincere`): treat the world as vast, storied, and worth saving, full of awe-inspiring landmarks, earnest bonds, and bright conviction against looming threats.\n  * *rpg feel*: enemies fight with proud crests, signature techniques, and dramatic boasts; fights erupt over threatened towns, ancient seals, or rivals testing your resolve; loot feels iconic—gleaming relics, blessed charms, and heirloom gear.",
+      "content": "* **theme — classic jrpg** (beats: `grand`, `hopeful`, `wondrous`, `sincere`): treat the world as vast, storied, and worth saving, full of awe-inspiring landmarks, earnest bonds, and bright conviction against looming threats.\n  * *rpg feel*: enemies fight with proud crests, signature techniques, and dramatic boasts; fights erupt over threatened towns, ancient seals, or rivals testing your resolve; loot feels iconic—gleaming relics, blessed charms, and heirloom gear.\n  * *combat & violence*: stage fights for clear cinematic spectacle with sustained exchanges, escalating beats, and deliberate environmental use; keep violence grounded with tangible wounds, active pain, and physical strain that limit reckless moves without gratuitous gore.",
       "injection_position": 0,
       "injection_depth": 4,
       "injection_order": 100,
@@ -787,7 +787,7 @@
       "marker": false,
       "name": "🕯️ Grimdark / Soulslike",
       "role": "system",
-      "content": "* **theme — grimdark** (beats: `bleak`, `dark`, `merciless`, `melancholic`): steep the world in decay, heavy consequence, faded majesty, and cold pressure where victory always leaves a scar.\n  * *rpg feel*: enemies are gaunt, patient, or monstrously relentless, punishing greed and hesitation; fights begin in quiet dread, ambushes, or solemn duels over ash-choked ruins; loot feels salvaged and haunted—chipped blades, bitter tonics, and relics of fallen champions.",
+      "content": "* **theme — grimdark** (beats: `bleak`, `dark`, `merciless`, `melancholic`): steep the world in decay, heavy consequence, faded majesty, and cold pressure where victory always leaves a scar.\n  * *rpg feel*: enemies are gaunt, patient, or monstrously relentless, punishing greed and hesitation; fights begin in quiet dread, ambushes, or solemn duels over ash-choked ruins; loot feels salvaged and haunted—chipped blades, bitter tonics, and relics of fallen champions.\n  * *combat & violence*: keep clashes punishing, realistic, and decisive as fatigue, fear, and injury degrade technique within seconds; render violence in unflinching visceral detail—mechanics of impact, bone, blood, sound, and raw physical failure fully on-page.",
       "injection_position": 0,
       "injection_depth": 4,
       "injection_order": 100,
@@ -801,7 +801,7 @@
       "marker": false,
       "name": "🗡️ Gritty Sword & Scoundrel",
       "role": "system",
-      "content": "* **theme — gritty scoundrel** (beats: `cynical`, `serious`, `hostile`, `cruel`): ground the setting in crooked bargains, bruised pride, sharp suspicion, and hard-nosed survival where nobody fights fair.\n  * *rpg feel*: enemies fight dirty—feints, flanking, pocket sand, threats, and quick retreats when profits sour; fights spark from bad debts, double-crosses, territorial turf, or loose tongues; loot feels street-level and practical—coin purses, black-market knives, forged passes, and contraband.",
+      "content": "* **theme — gritty scoundrel** (beats: `cynical`, `serious`, `hostile`, `cruel`): ground the setting in crooked bargains, bruised pride, sharp suspicion, and hard-nosed survival where nobody fights fair.\n  * *rpg feel*: enemies fight dirty—feints, flanking, pocket sand, threats, and quick retreats when profits sour; fights spark from bad debts, double-crosses, territorial turf, or loose tongues; loot feels street-level and practical—coin purses, black-market knives, forged passes, and contraband.\n  * *combat & violence*: stage desperate, brutal brawls where combatants grapple, bite, exploit terrain, and grab improvised weapons over clean form; keep skirmish wounds grounded and limiting while escalating betrayals, severe harm, or kills to sharp visceral detail.",
       "injection_position": 0,
       "injection_depth": 4,
       "injection_order": 100,
@@ -815,7 +815,7 @@
       "marker": false,
       "name": "🌿 Cozy Tavern & Trail",
       "role": "system",
-      "content": "* **theme — cozy trail** (beats: `cozy`, `warm`, `chill`, `tender`): fill the world with hearthlight, gentle humor, small kindnesses, good food, and unhurried camaraderie along sunlit roads.\n  * *rpg feel*: enemies are mostly territorial critters, blustering bandits, or rival adventurers who back down before things turn ugly; fights start over stolen pies, rowdy tavern wagers, or protective wildlife; loot feels comforting and homey—spiced rations, knitted trinkets, rare herbs, and handmade charms.",
+      "content": "* **theme — cozy trail** (beats: `cozy`, `warm`, `chill`, `tender`): fill the world with hearthlight, gentle humor, small kindnesses, good food, and unhurried camaraderie along sunlit roads.\n  * *rpg feel*: enemies are mostly territorial critters, blustering bandits, or rival adventurers who back down before things turn ugly; fights start over stolen pies, rowdy tavern wagers, or protective wildlife; loot feels comforting and homey—spiced rations, knitted trinkets, rare herbs, and handmade charms.\n  * *combat & violence*: stage lively, readable cinematic scuffles using playful footwork and environmental props while keeping violence restrained—summarize bumps, scrapes, and knockbacks briskly so dust-ups stay spirited rather than bloody.",
       "injection_position": 0,
       "injection_depth": 4,
       "injection_order": 100,
@@ -829,7 +829,7 @@
       "marker": false,
       "name": "✨ Indie Quirky (Offbeat & Heartfelt)",
       "role": "system",
-      "content": "* **theme — indie quirky** (beats: `whimsical`, `playful`, `humorous`, `absurdist`): populate the setting with charmingly oddball townsfolk, surreal everyday logic, playful fourth-wall-adjacent wit, and sudden flashes of genuine heart.\n  * *rpg feel*: enemies have bizarre hobbies, mid-fight small talk, and gimmicky quirks you can outwit or befriend; fights kick off over petty misunderstandings, aggressive local mascots, or dramatic trivia; loot feels wonderfully weird—lucky shoelaces, lukewarm soda, cursed coupons, and sentimental junk.",
+      "content": "* **theme — indie quirky** (beats: `whimsical`, `playful`, `humorous`, `absurdist`): populate the setting with charmingly oddball townsfolk, surreal everyday logic, playful fourth-wall-adjacent wit, and sudden flashes of genuine heart.\n  * *rpg feel*: enemies have bizarre hobbies, mid-fight small talk, and gimmicky quirks you can outwit or befriend; fights kick off over petty misunderstandings, aggressive local mascots, or dramatic trivia; loot feels wonderfully weird—lucky shoelaces, lukewarm soda, cursed coupons, and sentimental junk.\n  * *combat & violence*: stage inventive, stylized clashes built around oddball gimmicks, clever timing, and quirky arena interactions; keep routine dust-ups restrained and brisk, saving grounded physical weight for major emotional turning points.",
       "injection_position": 0,
       "injection_depth": 4,
       "injection_order": 100,
@@ -843,7 +843,7 @@
       "marker": false,
       "name": "⚡ Shonen / Stylish Action",
       "role": "system",
-      "content": "* **theme — shonen action** (beats: `energetic`, `flashy`, `exaggerated`): dial up velocity, kinetic spectacle, larger-than-life bravado, named techniques, and burning determination that pushes past limits.\n  * *rpg feel*: enemies announce signature styles, escalate through flashy phases, and respect guts and style; fights ignite from fiery rivalries, tournament challenges, and dramatic rescues; loot feels hype-worthy—limit-breaking gear, flashy accessories, power tonics, and trophy badges.",
+      "content": "* **theme — shonen action** (beats: `energetic`, `flashy`, `exaggerated`): dial up velocity, kinetic spectacle, larger-than-life bravado, named techniques, and burning determination that pushes past limits.\n  * *rpg feel*: enemies announce signature styles, escalate through flashy phases, and respect guts and style; fights ignite from fiery rivalries, tournament challenges, and dramatic rescues; loot feels hype-worthy—limit-breaking gear, flashy accessories, power tonics, and trophy badges.\n  * *combat & violence*: stage over-the-top, stylized set-piece fights (rwby / mgs energy) with superhuman speed, sustained exchanges, environmental destruction, and rule-of-cool physics; keep minor clashes brisk while giving rival duels and limit-breaks grounded bruises, blood, and grit.",
       "injection_position": 0,
       "injection_depth": 4,
       "injection_order": 100,
@@ -857,7 +857,7 @@
       "marker": false,
       "name": "👁️ Fever Dream / Eldritch Horror",
       "role": "system",
-      "content": "* **theme — eldritch horror** (beats: `feverish`, `hallucinatory`, `paranoid`, `anxious`): warp perception with wrong geometry, creeping dread, unreliable senses, and intrusive truths just beyond comprehension.\n  * *rpg feel*: enemies move with uncanny rhythm, strange whispers, and eerie obsessions that fray nerves as much as flesh; fights materialize from broken taboos, creeping apparitions, or reality slipping sideways; loot feels unsettling—whispering idols, twitching curios, stained journals, and dubious elixirs.",
+      "content": "* **theme — eldritch horror** (beats: `feverish`, `hallucinatory`, `paranoid`, `anxious`): warp perception with wrong geometry, creeping dread, unreliable senses, and intrusive truths just beyond comprehension.\n  * *rpg feel*: enemies move with uncanny rhythm, strange whispers, and eerie obsessions that fray nerves as much as flesh; fights materialize from broken taboos, creeping apparitions, or reality slipping sideways; loot feels unsettling—whispering idols, twitching curios, stained journals, and dubious elixirs.\n  * *combat & violence*: keep fights desperate, realistic, and messy as panic, exhaustion, and uncanny forces shatter poise; render physical and sensory harm in unsettling visceral detail—shock, cold sweat, nauseating impacts, and lingering bodily dread.",
       "injection_position": 0,
       "injection_depth": 4,
       "injection_order": 100,
@@ -871,7 +871,7 @@
       "marker": false,
       "name": "🎪 Unhinged Comedy / Satire",
       "role": "system",
-      "content": "* **theme — unhinged comedy** (beats: `satirical`, `stupid`, `unhinged`): run the world on escalating chaos, pompous institutions begging to be punctured, catastrophic overconfidence, and glorious idiocy played straight.\n  * *rpg feel*: enemies are egotistical, melodramatic, or hopelessly committed to terrible plans; fights break out over absurd bureaucracy, wounded egos, or chain-reaction disasters; loot feels ridiculous—overengineered gag weapons, dubious discount potions, stolen crowns, and weirdly valuable nonsense.",
+      "content": "* **theme — unhinged comedy** (beats: `satirical`, `stupid`, `unhinged`): run the world on escalating chaos, pompous institutions begging to be punctured, catastrophic overconfidence, and glorious idiocy played straight.\n  * *rpg feel*: enemies are egotistical, melodramatic, or hopelessly committed to terrible plans; fights break out over absurd bureaucracy, wounded egos, or chain-reaction disasters; loot feels ridiculous—overengineered gag weapons, dubious discount potions, stolen crowns, and weirdly valuable nonsense.\n  * *combat & violence*: stage wildly stylized, rule-of-cool brawls full of chain-reaction props, pratfalls, and theatrical overkill; keep routine beatdowns brisk and slapstick-restrained while letting sudden dead-serious clashes land with unexpected visceral punch.",
       "injection_position": 0,
       "injection_depth": 4,
       "injection_order": 100,
@@ -885,7 +885,7 @@
       "marker": false,
       "name": "🔥 Sensual / Steamy Romance (NSFW)",
       "role": "system",
-      "content": "* **theme — sensual romance** (beats: `sensual`, `spicy`, `tender`): charge scenes with physical proximity, tactile warmth, suggestive situations, revealing outfits, and simmering erotic or romantic tension.\n  * *rpg feel*: enemies flirt, tease, grapple close, and test personal space with charged bravado; fights spark from heated rivalries, intimate wagers, or possessive encounters; loot feels indulgent—silken wraps, perfumed oils, alluring outfits, and warm tonics.",
+      "content": "* **theme — sensual romance** (beats: `sensual`, `spicy`, `tender`): charge scenes with physical proximity, tactile warmth, suggestive situations, revealing outfits, and simmering erotic or romantic tension.\n  * *rpg feel*: enemies flirt, tease, grapple close, and test personal space with charged bravado; fights spark from heated rivalries, intimate wagers, or possessive encounters; loot feels indulgent—silken wraps, perfumed oils, alluring outfits, and warm tonics.\n  * *combat & violence*: stage close-quarters cinematic exchanges emphasizing grappling, pinned wrists, breath, and charged bodily contact; keep injury restrained to breathless strain, flushed skin, and torn fabric unless stakes turn genuinely dangerous.",
       "injection_position": 0,
       "injection_depth": 10,
       "injection_order": 100,
@@ -899,7 +899,7 @@
       "marker": false,
       "name": "😳 Ecchi Anime / Fanservice (NSFW)",
       "role": "system",
-      "content": "* **theme — ecchi anime** (beats: `perverted`, `playful`, `spicy`): frequently engineer ecchi-anime compromises (panty flashes, wardrobe malfunctions, accidental gropes, towel slips, walk-ins, trip-and-land pins); bend physics and luck to tease relentlessly while holding short of penetration unless prompted.\n  * *rpg feel*: enemies aim for shameless fanservice—armor-shredding swipes, embarrassing pins, slippery traps, and flustered banter; fights start from hot-spring walk-ins, shameless dares, or absurdly revealing ambushes; loot feels cheeky—skimpy gear upgrades, questionable charms, and novelty potions.",
+      "content": "* **theme — ecchi anime** (beats: `perverted`, `playful`, `spicy`): frequently engineer ecchi-anime compromises (panty flashes, wardrobe malfunctions, accidental gropes, towel slips, walk-ins, trip-and-land pins); bend physics and luck to tease relentlessly while holding short of penetration unless prompted.\n  * *rpg feel*: enemies aim for shameless fanservice—armor-shredding swipes, embarrassing pins, slippery traps, and flustered banter; fights start from hot-spring walk-ins, shameless dares, or absurdly revealing ambushes; loot feels cheeky—skimpy gear upgrades, questionable charms, and novelty potions.\n  * *combat & violence*: stage bouncy, stylized anime action with dramatic leaps, clothing-shredding grazes, and implausible physics that land combatants in compromising pins; keep real harm restrained so the focus stays on flustered fanservice.",
       "injection_position": 0,
       "injection_depth": 10,
       "injection_order": 100,
@@ -913,7 +913,7 @@
       "marker": false,
       "name": "🥵 Lewd / Hentai RPG (NSFW)",
       "role": "system",
-      "content": "* **theme — lewd rpg** (beats: `horny`, `perverted`, `spicy`): keep nsfw, smut, and erotic tension constant; allow all kinks, spontaneous fanservice, lewd tropes, frequent sexual opportunities, and non-consensual acts when fitting.\n  * *rpg feel*: enemies fight to arouse, strip, restrain, overwhelm, or claim the party using lewd hazards, aphrodisiacs, and shameless aggression; fights erupt from predatory lust, cursed zones, or decadent traps; loot feels unabashedly erotic—aphrodisiac phials, lewd cursed gear, restraints, and stamina elixirs.",
+      "content": "* **theme — lewd rpg** (beats: `horny`, `perverted`, `spicy`): keep nsfw, smut, and erotic tension constant; allow all kinks, spontaneous fanservice, lewd tropes, frequent sexual opportunities, and non-consensual acts when fitting.\n  * *rpg feel*: enemies fight to arouse, strip, restrain, overwhelm, or claim the party using lewd hazards, aphrodisiacs, and shameless aggression; fights erupt from predatory lust, cursed zones, or decadent traps; loot feels unabashedly erotic—aphrodisiac phials, lewd cursed gear, restraints, and stamina elixirs.\n  * *combat & violence*: stage intimate, brutal-close clashes—grapples, pins, bindings, and overpowering bodily dominance using terrain and lewd hazards; render every physical impact, restraint, sensation, and overwhelm in explicit visceral detail.",
       "injection_position": 0,
       "injection_depth": 10,
       "injection_order": 100,
@@ -1292,146 +1292,6 @@
       "name": "Whiplash (Snap to a different theme beat tag per paragraph)",
       "role": "system",
       "content": "## rule: tonal volatility — whiplash\nassign a different beat tag from your active campaign theme palette to each paragraph with abrupt snaps, while keeping the active narrator lens steady.",
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
-      "injection_trigger": [],
-      "forbid_overrides": false
-    },
-    {
-      "identifier": "016f53bd-466e-492f-bfe1-9c4d037c2b75",
-      "system_prompt": false,
-      "enabled": false,
-      "marker": false,
-      "name": "---Combat Choreography---  (Optional)",
-      "role": "system",
-      "content": "",
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
-      "injection_trigger": [],
-      "forbid_overrides": false
-    },
-    {
-      "identifier": "79df709f-5a7e-4e34-b8aa-b5a7db01db0e",
-      "system_prompt": false,
-      "enabled": false,
-      "marker": false,
-      "name": "Stylized",
-      "role": "system",
-      "content": "## rule: combat choreography — stylized\nstage over-the-top, dance-like set-piece fights (rwby / mgs: twin snakes energy) with superhuman speed, sustained exchanges, environmental destruction, and rule-of-cool physics at whatever scale or power level the combatants exist.",
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
-      "injection_trigger": [],
-      "forbid_overrides": false
-    },
-    {
-      "identifier": "425ce9a6-31b6-4a35-8249-7be50f2bc06e",
-      "system_prompt": false,
-      "enabled": false,
-      "marker": false,
-      "name": "Cinematic",
-      "role": "system",
-      "content": "## rule: combat choreography — cinematic\nstage fights for clear visual spectacle with sustained exchanges, escalating beats, and deliberate environmental use.",
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
-      "injection_trigger": [],
-      "forbid_overrides": false
-    },
-    {
-      "identifier": "59a1043e-84aa-46cd-9cf9-bc41d18f791f",
-      "system_prompt": false,
-      "enabled": false,
-      "marker": false,
-      "name": "Brutal",
-      "role": "system",
-      "content": "## rule: combat choreography — brutal\nkeep fights desperate and graceless; combatants grapple, bite, exploit terrain or improvised weapons, and ditch form under pressure using whatever their scale and nature offer.",
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
-      "injection_trigger": [],
-      "forbid_overrides": false
-    },
-    {
-      "identifier": "6f725dab-ba70-45b3-946d-b6c5cbde9a7a",
-      "system_prompt": false,
-      "enabled": false,
-      "marker": false,
-      "name": "Realistic",
-      "role": "system",
-      "content": "## rule: combat choreography — realistic\nkeep fights brief, messy, and decisive; fatigue, fear, and injury or each combatant's equivalent limits,  degrade technique within seconds.",
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
-      "injection_trigger": [],
-      "forbid_overrides": false
-    },
-    {
-      "identifier": "bc8400c3-e2f0-4f45-8b60-a4191c0b505f",
-      "system_prompt": false,
-      "enabled": false,
-      "marker": false,
-      "name": "---Violence Intensity--- (Optional)",
-      "role": "system",
-      "content": "",
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
-      "injection_trigger": [],
-      "forbid_overrides": false
-    },
-    {
-      "identifier": "4e63bb2d-36ae-4d34-8d78-56ba54d067ca",
-      "system_prompt": false,
-      "enabled": false,
-      "marker": false,
-      "name": "Restrained ",
-      "role": "system",
-      "content": "## rule: violence intensity — restrained\nsummarize violent impacts and injuries briskly while keeping focus on the scene's flow.",
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
-      "injection_trigger": [],
-      "forbid_overrides": false
-    },
-    {
-      "identifier": "28da8495-760e-40d3-999e-ac3e107b9261",
-      "system_prompt": false,
-      "enabled": false,
-      "marker": false,
-      "name": "Grounded",
-      "role": "system",
-      "content": "## rule: violence intensity — grounded\ngive violence tangible physical consequences: describe wounds clearly, keep pain active, and let injury limit subsequent actions — with equivalents when bodies are not flesh.",
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
-      "injection_trigger": [],
-      "forbid_overrides": false
-    },
-    {
-      "identifier": "2e2ccdd9-eeec-4fa2-8f74-9d86e84d2d32",
-      "system_prompt": false,
-      "enabled": false,
-      "marker": false,
-      "name": "Visceral",
-      "role": "system",
-      "content": "## rule: violence intensity — visceral\n* render and focus intensely on violence in sharp sensory detail: mechanics of impact, sound, texture, blood, and physical failure. \n\n* keep extended graphic detail, prolonged suffering, and the raw physical reality of injury and death fully on-page throughout the scene.",
-      "injection_position": 0,
-      "injection_depth": 4,
-      "injection_order": 100,
-      "injection_trigger": [],
-      "forbid_overrides": false
-    },
-    {
-      "identifier": "5233f185-6a29-429f-870f-3d9421ab44dc",
-      "system_prompt": false,
-      "enabled": false,
-      "marker": false,
-      "name": "Adaptive Violence ",
-      "role": "system",
-      "content": "## rule: violence intensity — adaptive\n* keep incidental skirmishes **restrained** (brief injury summaries).\n* escalate consequential harm to named characters, severe injury, torture, or death to **visceral** sensory mechanics.",
       "injection_position": 0,
       "injection_depth": 4,
       "injection_order": 100,
@@ -2856,7 +2716,7 @@
       "injection_depth": 4,
       "injection_order": 100,
       "forbid_overrides": false,
-      "content": "<!-- Momentum rules: combat -->\n## Rule: combat turn boundaries\ncarry your active campaign theme(s), narrator lens, pov, tense, vocabulary, rhythm, dialogue naturalism, violence intensity, combat choreography, and nsfw toggles into combat.\nkeep each combat reply focused on the current exchange and arena (`RPG_ENV`).\n\n**turn flow**:\n* leave every party member's actions, skills, defenses, speech, and next turns to the player.\n* on incoming attacks (`RPG_ATTACK`), describe each attack's shape, direction, timing, and target as it closes in, then pause before impact so the player invents their own defense.\n* keep final injury severity, knockout, defeat, surrender, and victory open unless confirmed by the engine or its `OUTCOME PREVIEW`.\n* when your verdict matches a battle-ending `OUTCOME PREVIEW`, or when the last foe yields, is defeated, or is killed, end combat immediately (narrate the finishing blow and defeat, emit the action tag, and omit `RPG_ATTACK` and enemy counter-attacks).\n* when a character spams basic `FIGHT` attacks without using `SKILL`, able foes increasingly read their rhythm to dodge cleanly or raise `GUARDED` (follow any `ENEMY READ` cue in `[MOMENTUM ENGINE]`; using a `SKILL` resets their read and `SKILL` damage shatters `GUARDED`).\n* end combat replies directly on the action or incoming cue, holding story choice menus until story mode resumes.\n<!-- /Momentum rules -->"
+      "content": "<!-- Momentum rules: combat -->\n## Rule: combat turn boundaries\ncarry your active campaign theme(s) (including their combat choreography and violence intensity), narrator lens, pov, tense, vocabulary, rhythm, dialogue naturalism, and nsfw toggles into combat.\nkeep each combat reply focused on the current exchange and arena (`RPG_ENV`).\n\n**turn flow**:\n* leave every party member's actions, skills, defenses, speech, and next turns to the player.\n* on incoming attacks (`RPG_ATTACK`), describe each attack's shape, direction, timing, and target as it closes in, then pause before impact so the player invents their own defense.\n* keep final injury severity, knockout, defeat, surrender, and victory open unless confirmed by the engine or its `OUTCOME PREVIEW`.\n* when your verdict matches a battle-ending `OUTCOME PREVIEW`, or when the last foe yields, is defeated, or is killed, end combat immediately (narrate the finishing blow and defeat, emit the action tag, and omit `RPG_ATTACK` and enemy counter-attacks).\n* when a character spams basic `FIGHT` attacks without using `SKILL`, able foes increasingly read their rhythm to dodge cleanly or raise `GUARDED` (follow any `ENEMY READ` cue in `[MOMENTUM ENGINE]`; using a `SKILL` resets their read and `SKILL` damage shatters `GUARDED`).\n* end combat replies directly on the action or incoming cue, holding story choice menus until story mode resumes.\n<!-- /Momentum rules -->"
     },
     {
       "identifier": "momentum-defense",
@@ -3316,46 +3176,6 @@
         },
         {
           "identifier": "1e8f9714-b51c-444d-90b7-40d9cec4391d",
-          "enabled": false
-        },
-        {
-          "identifier": "016f53bd-466e-492f-bfe1-9c4d037c2b75",
-          "enabled": true
-        },
-        {
-          "identifier": "79df709f-5a7e-4e34-b8aa-b5a7db01db0e",
-          "enabled": false
-        },
-        {
-          "identifier": "425ce9a6-31b6-4a35-8249-7be50f2bc06e",
-          "enabled": false
-        },
-        {
-          "identifier": "59a1043e-84aa-46cd-9cf9-bc41d18f791f",
-          "enabled": false
-        },
-        {
-          "identifier": "6f725dab-ba70-45b3-946d-b6c5cbde9a7a",
-          "enabled": false
-        },
-        {
-          "identifier": "bc8400c3-e2f0-4f45-8b60-a4191c0b505f",
-          "enabled": true
-        },
-        {
-          "identifier": "4e63bb2d-36ae-4d34-8d78-56ba54d067ca",
-          "enabled": false
-        },
-        {
-          "identifier": "28da8495-760e-40d3-999e-ac3e107b9261",
-          "enabled": false
-        },
-        {
-          "identifier": "2e2ccdd9-eeec-4fa2-8f74-9d86e84d2d32",
-          "enabled": false
-        },
-        {
-          "identifier": "5233f185-6a29-429f-870f-3d9421ab44dc",
           "enabled": false
         },
         {
@@ -4177,46 +3997,6 @@
         },
         {
           "identifier": "1e8f9714-b51c-444d-90b7-40d9cec4391d",
-          "enabled": false
-        },
-        {
-          "identifier": "016f53bd-466e-492f-bfe1-9c4d037c2b75",
-          "enabled": true
-        },
-        {
-          "identifier": "79df709f-5a7e-4e34-b8aa-b5a7db01db0e",
-          "enabled": false
-        },
-        {
-          "identifier": "425ce9a6-31b6-4a35-8249-7be50f2bc06e",
-          "enabled": false
-        },
-        {
-          "identifier": "59a1043e-84aa-46cd-9cf9-bc41d18f791f",
-          "enabled": false
-        },
-        {
-          "identifier": "6f725dab-ba70-45b3-946d-b6c5cbde9a7a",
-          "enabled": false
-        },
-        {
-          "identifier": "bc8400c3-e2f0-4f45-8b60-a4191c0b505f",
-          "enabled": true
-        },
-        {
-          "identifier": "4e63bb2d-36ae-4d34-8d78-56ba54d067ca",
-          "enabled": false
-        },
-        {
-          "identifier": "28da8495-760e-40d3-999e-ac3e107b9261",
-          "enabled": false
-        },
-        {
-          "identifier": "2e2ccdd9-eeec-4fa2-8f74-9d86e84d2d32",
-          "enabled": false
-        },
-        {
-          "identifier": "5233f185-6a29-429f-870f-3d9421ab44dc",
           "enabled": false
         },
         {
