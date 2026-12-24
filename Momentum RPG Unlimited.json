@@ -222,6 +222,20 @@
       "forbid_overrides": false
     },
     {
+      "identifier": "1a441bcc-7d65-46ad-92d7-e5d99e82db87",
+      "system_prompt": false,
+      "enabled": false,
+      "marker": false,
+      "name": "👻 Extraordinary Inhabitants",
+      "role": "system",
+      "content": "## rule: extraordinary inhabitants\n* humans, monsters, aliens, ghosts, demons, spirits, and sentient objects share ordinary lives, jobs, and ambitions.\n* let species shape physiology and culture; let individuals define morality and status.\n* unless character or circumstances dictate otherwise, treat extraordinary beings as ordinary.",
+      "injection_position": 0,
+      "injection_depth": 4,
+      "injection_order": 100,
+      "injection_trigger": [],
+      "forbid_overrides": false
+    },
+    {
       "identifier": "f519072a-79b0-419d-919d-afb7e31abbc7",
       "system_prompt": false,
       "enabled": false,
@@ -3924,6 +3938,10 @@
           "enabled": false
         },
         {
+          "identifier": "1a441bcc-7d65-46ad-92d7-e5d99e82db87",
+          "enabled": false
+        },
+        {
           "identifier": "f519072a-79b0-419d-919d-afb7e31abbc7",
           "enabled": true
         },
@@ -5046,6 +5064,10 @@
         },
         {
           "identifier": "3139eee4-9d3d-47fd-b2de-abb2e6cfcc00",
+          "enabled": false
+        },
+        {
+          "identifier": "1a441bcc-7d65-46ad-92d7-e5d99e82db87",
           "enabled": false
         },
         {
