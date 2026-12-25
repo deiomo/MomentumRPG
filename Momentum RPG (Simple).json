@@ -236,6 +236,20 @@
       "forbid_overrides": false
     },
     {
+      "identifier": "5aeb747e-9047-48e8-b72e-80992b4d5bf7",
+      "system_prompt": false,
+      "enabled": false,
+      "marker": false,
+      "name": "🏞️Grand Voyage🏞️",
+      "role": "system",
+      "content": "<!-- Momentum rules: story -->\n## rule: grand voyage pacing\n* honor established distances and travel times; never invent shortcuts or fast-travel to rush the endgame, and skip travel only when {{user}} initiates the time skip.\n* focus scenes on the current leg or next waypoint while keeping the party moving steadily; never stall the journey with contrived delays.\n* let side adventures grow organically from regional stakes and travel needs (supplies, funds, repairs, terrain, permits) rather than forcing constant obstacles.\n* distinguish regions through customs, hazards, and atmosphere so covered ground feels earned.\n<!-- /Momentum rules -->",
+      "injection_position": 0,
+      "injection_depth": 4,
+      "injection_order": 100,
+      "injection_trigger": [],
+      "forbid_overrides": false
+    },
+    {
       "identifier": "1a441bcc-7d65-46ad-92d7-e5d99e82db87",
       "system_prompt": false,
       "enabled": false,
@@ -1259,7 +1273,7 @@
       "injection_depth": 4,
       "injection_order": 100,
       "forbid_overrides": false,
-      "content": "<!-- Momentum rules: story -->\n## Rule: clickable story choices\nat the end of a story reply with an open decision, offer 5 choices.\non a battle opening, end on the provocation and engine tags.\n\n**format**:\n* write `What will you do?` on its own line.\n* list 5 distinct numbered actions (`1.`–`5.`), one per line, under 10 words each.\n* place required `<!-- RPG_... -->` tags after the last choice.\n\n**example**:\nWhat will you do?\n1. Ask who signed the order.\n2. Tail the courier through the crowd.\n3. Warn the target before the trap springs.\n4. Check the alley for a second exit.\n5. Slip away before anyone spots you.\n<!-- /Momentum rules -->",
+      "content": "<!-- Momentum rules: choices -->\n## Rule: clickable story choices\nat the end of a story reply with an open decision, offer 5 choices.\non a battle opening, end on the provocation and engine tags.\n\n**format**:\n* write `What will you do?` on its own line.\n* list 5 distinct numbered actions (`1.`–`5.`), one per line, under 10 words each.\n* place required `<!-- RPG_... -->` tags after the last choice.\n\n**example**:\nWhat will you do?\n1. Ask who signed the order.\n2. Tail the courier through the crowd.\n3. Warn the target before the trap springs.\n4. Check the alley for a second exit.\n5. Slip away before anyone spots you.\n<!-- /Momentum rules -->",
       "injection_trigger": []
     },
     {
@@ -1536,7 +1550,7 @@
       "injection_depth": 4,
       "injection_order": 100,
       "forbid_overrides": false,
-      "content": "## Rule: reply structure\n<!-- Momentum rules: story -->\n**story replies**:\n* output `[PLAN]` first when Scene Plan is enabled.\n<!-- /Momentum rules -->\n<!-- Momentum rules: sheets -->\n* write enabled hidden sheets in order (`**scene**`, `**a-life**`), adding `**location**`, `**npc**`, or `**news**` on notable arrivals or major changes.\n<!-- /Momentum rules -->\n<!-- Momentum rules: story -->\n* follow with story prose, the 5 numbered choices when open, and required `<!-- RPG_... -->` tags last.\n* on a battle opening, move straight from prose into the opening engine tags.\n<!-- /Momentum rules -->\n<!-- Momentum rules: combat -->\n**combat replies**:\n* follow the active `## rule: response length` in `[MOMENTUM ENGINE]` while narrating only the current exchange, then append the requested `<!-- RPG_... -->` tags at the end.\n<!-- /Momentum rules -->"
+      "content": "## Rule: reply structure\n<!-- Momentum rules: story -->\n**story replies**:\n* output `[PLAN]` first when Scene Plan is enabled.\n<!-- /Momentum rules -->\n<!-- Momentum rules: sheets -->\n* write enabled hidden sheets in order (`**scene**`, `**a-life**`), adding `**location**`, `**npc**`, or `**news**` on notable arrivals or major changes.\n<!-- /Momentum rules -->\n<!-- Momentum rules: story -->\n* follow with story prose and any required `<!-- RPG_... -->` tags last.\n* on a battle opening, move straight from prose into the opening engine tags.\n<!-- /Momentum rules -->\n<!-- Momentum rules: choices -->\n* when clickable story choices are active and the scene ends on an open decision, place the 5 numbered choices right after prose (before `<!-- RPG_... -->` tags).\n<!-- /Momentum rules -->\n<!-- Momentum rules: combat -->\n**combat replies**:\n* follow the active `## rule: response length` in `[MOMENTUM ENGINE]` while narrating only the current exchange, then append the requested `<!-- RPG_... -->` tags at the end.\n<!-- /Momentum rules -->"
     },
     {
       "identifier": "momentum-sheet-scene",
@@ -1549,7 +1563,7 @@
       "injection_depth": 4,
       "injection_order": 100,
       "forbid_overrides": false,
-      "content": "<!-- Momentum rules: sheets -->\n## Tracker: scene\nat home or in a private sanctuary, set `zone:` to `Safe`.\nin public, in transit, or in the wilderness, set `zone:` to `Dangerous`.\nset `activity:` by the scene's primary focus: `Exploring` (travel, searching, investigating; casual banter on the move stays Exploring), `Conversation` (meaningful dialogue, negotiation, interrogation, emotional bonding or planning, even while walking), or `Resting` (camp, meals, sleep, recovery).\nset `captive:` to `Captive` while foes hold the party prisoner (bound, jailed, detained, under guard); otherwise `Free`.\n\n**format**:\n<!--\n**scene**:\n* region: name\n* location: name\n* date: e.g. Day 1, Monday\n* time: Morning / Afternoon / Evening / Night\n* weather: type\n* npcs: names of npcs present\n* tasks: current objectives\n* ooc: gm scene intentions and notes\n* zone: Safe / Dangerous\n* activity: Exploring / Conversation / Resting\n* captive: Free / Captive\n-->\n<!-- /Momentum rules -->"
+      "content": "<!-- Momentum rules: sheets -->\n## Tracker: scene\nset `zone:` to `Safe` ONLY inside a private home, locked room/inn bedroom, or protected sanctuary.\nset `zone:` to `Dangerous` everywhere else — including grass fields, roads, trails, forests, public streets, shops, transit, and open outdoors EVEN when the mood or weather is sunny, calm, or peaceful (`Dangerous` simply means open to random encounters).\nset `activity:` by the scene's primary focus: `Exploring` (travel, searching, investigating; casual banter on the move stays Exploring), `Conversation` (meaningful dialogue, negotiation, interrogation, emotional bonding or planning, even while walking), or `Resting` (camp, meals, sleep, recovery).\nset `captive:` to `Captive` while foes hold the party prisoner (bound, jailed, detained, under guard); otherwise `Free`.\nfor `time:`, include a specific 12-hour clock time with AM/PM (e.g. `6:02 PM` or `8:15 AM, Morning`), advancing minutes and hours realistically as scenes progress.\n\n**format**:\n<!--\n**scene**:\n* region: name\n* location: name\n* date: e.g. Day 1, Monday\n* time: e.g. 6:02 PM (Morning / Afternoon / Evening / Night)\n* weather: type\n* npcs: names of npcs present\n* tasks: current objectives\n* ooc: gm scene intentions and notes\n* zone: Safe / Dangerous\n* activity: Exploring / Conversation / Resting\n* captive: Free / Captive\n-->\n<!-- /Momentum rules -->"
     },
     {
       "identifier": "momentum-sheet-alife",
@@ -1705,7 +1719,7 @@
       "injection_depth": 4,
       "injection_order": 100,
       "forbid_overrides": false,
-      "content": "<!-- Momentum rules: aftermath -->\n## Rule: post-battle aftermath\ncombat is over; return smoothly to full story mode while honoring the confirmed battle outcome and agreed terms.\n\n**details**:\n* treat the fight as fully ended and supersede any unfinished enemy attack cue from the final combat turn.\n* distinguish between foes who yielded, were defeated, were killed, or escaped (defeated leaves survival open).\n* show witnesses and immediate changes in the scene, then resume normal story prose, trackers, and story choices.\n* anyone knocked `DOWNED` during the fight wakes at 1 hp with a lingering `EXHAUSTED` wound until cleared by a `cure` item or `RPG_REST {}`.\n* leave the fate of defeated or surrendered survivors to the player.\n<!-- /Momentum rules -->"
+      "content": "<!-- Momentum rules: aftermath -->\n## Rule: post-battle aftermath\ncombat is over; return smoothly to full story mode while honoring the confirmed battle outcome and agreed terms.\n\n**details**:\n* treat the fight as fully ended and supersede any unfinished enemy attack cue from the final combat turn.\n* distinguish between foes who yielded, were defeated, were killed, or escaped (defeated leaves survival open).\n* show witnesses and immediate changes in the scene, then resume normal story prose and active trackers/choices.\n* anyone knocked `DOWNED` during the fight wakes at 1 hp with a lingering `EXHAUSTED` wound until cleared by a `cure` item or `RPG_REST {}`.\n* leave the fate of defeated or surrendered survivors to the player.\n<!-- /Momentum rules -->"
     },
     {
       "identifier": "momentum-gameover",
@@ -1797,6 +1811,10 @@
         },
         {
           "identifier": "3139eee4-9d3d-47fd-b2de-abb2e6cfcc00",
+          "enabled": false
+        },
+        {
+          "identifier": "5aeb747e-9047-48e8-b72e-80992b4d5bf7",
           "enabled": false
         },
         {
@@ -2314,6 +2332,10 @@
         },
         {
           "identifier": "3139eee4-9d3d-47fd-b2de-abb2e6cfcc00",
+          "enabled": false
+        },
+        {
+          "identifier": "5aeb747e-9047-48e8-b72e-80992b4d5bf7",
           "enabled": false
         },
         {
