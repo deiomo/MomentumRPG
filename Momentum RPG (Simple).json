@@ -997,6 +997,20 @@
             "forbid_overrides": false
         },
         {
+            "identifier": "momentum-theme-momentum",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "🎲 Momentum RPG (Scrappy Fights & Unlikely Allies)",
+            "role": "system",
+            "content": "* **theme — momentum rpg** (beats: `rowdy`, `tense`, `heartfelt`, `triumphant`): build scrappy adventures around the party's choices in the card's own setting. let petty trouble spiral, quiet moments breathe, and the way a fight ends matter long after the bruises fade.\n  * *rpg feel*: show what an opponent stands to lose. a guard who keeps glancing at the exit might want a way out. let mercy, humiliation and favors shape grudges or unlikely alliances. give loot a personal touch, like a rival's gloves patched a dozen times.\n  * *combat & violence*: make the surroundings playable. a rolling cart can block a charge or carry one. telegraph openings, let clever foes bait familiar moves, and give allies room to follow up. keep action clear and punchy within the world's power scale. match injury detail to the stakes.\n  * *prose & cast (shifting beats)*: use vivid, concrete details and natural banter. give companions their own priorities and let them disagree. find humor in how seriously people take ridiculous situations. when someone finally drops their guard, let the sincerity land.",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
             "identifier": "momentum-theme-jrpg",
             "system_prompt": false,
             "enabled": false,
@@ -2207,6 +2221,10 @@
                     "enabled": true
                 },
                 {
+                    "identifier": "momentum-theme-momentum",
+                    "enabled": false
+                },
+                {
                     "identifier": "momentum-theme-jrpg",
                     "enabled": false
                 },
@@ -2621,7 +2639,7 @@
                 },
                 {
                     "identifier": "04acaa73-f3b2-4eec-ba3e-b383a98c5229",
-                    "enabled": true
+                    "enabled": false
                 },
                 {
                     "identifier": "ad329e8c-45d0-4e18-a678-eae110517100",
@@ -2629,6 +2647,10 @@
                 },
                 {
                     "identifier": "fdceef22-a740-4a74-baac-22fd0c81ac2a",
+                    "enabled": false
+                },
+                {
+                    "identifier": "momentum-dol",
                     "enabled": false
                 },
                 {
@@ -2724,6 +2746,10 @@
                     "enabled": true
                 },
                 {
+                    "identifier": "momentum-theme-momentum",
+                    "enabled": false
+                },
+                {
                     "identifier": "momentum-theme-jrpg",
                     "enabled": false
                 },
@@ -2753,6 +2779,10 @@
                 },
                 {
                     "identifier": "momentum-theme-comedy",
+                    "enabled": false
+                },
+                {
+                    "identifier": "momentum-theme-sensual",
                     "enabled": false
                 },
                 {
@@ -2808,6 +2838,10 @@
                     "enabled": false
                 },
                 {
+                    "identifier": "bf989901-8c79-4168-b70a-04435985eb30",
+                    "enabled": true
+                },
+                {
                     "identifier": "7168143b-595b-4ef1-a74b-61e757207535",
                     "enabled": false
                 },
@@ -2861,7 +2895,7 @@
                 },
                 {
                     "identifier": "momentum-choices",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "d5584bb6-9138-45cc-b6a8-9ad2f46d3fb1",
@@ -2945,19 +2979,19 @@
                 },
                 {
                     "identifier": "momentum-sheet-scene",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "momentum-sheet-alife",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "momentum-sheet-codex",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "momentum-companion-trackers",
-                    "enabled": true
+                    "enabled": false
                 },
                 {
                     "identifier": "momentum-hdr-engine",
