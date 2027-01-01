@@ -32,7 +32,7 @@
             "enabled": false,
             "marker": false,
             "role": "system",
-            "content": "# Momentum RPG (Simple)\nTurn-based open-world text RPG powered by Momentum Companion, built around a single cohesive theme inspired by *Shin Megami Tensei*.\n\n## Note on Tone (Read First!)\nMomentum RPG (Simple) uses **direct, plain, minimalist prose** with **unyielding character integrity** and **weird, wacky side characters** coexisting alongside stark, consequential stakes in the character card's setting.\n\nInstead of dozens of tone, narrator, and addon toggles, the theme is baked in. At most, pick your **Response Length**, **Narrative Mode**, and **POV** below—and keep **---⚔️ Momentum RPG & Companion---** enabled for combat, progression, and trackers.",
+            "content": "# Momentum RPG Simple (Nocturne)\nTurn-based open-world text RPG powered by Momentum Companion, built around a single cohesive theme inspired by *Shin Megami Tensei*.\n\n## Note on Tone (Read First!)\nMomentum RPG Simple (Nocturne) uses **direct, plain, minimalist prose** with **unyielding character integrity** and **weird, wacky side characters** coexisting alongside stark, consequential stakes in the character card's setting.\n\nInstead of dozens of tone, narrator, and addon toggles, the theme is baked in. At most, pick your **Response Length**, **Narrative Mode**, and **POV** below—and keep **---⚔️ Momentum RPG & Companion---** enabled for combat, progression, and trackers.",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -57,7 +57,7 @@
             "identifier": "26787120-0e33-4d0c-b0e8-271cb8debb2a",
             "name": "🔞 Adult Mode (Optional)",
             "system_prompt": false,
-            "enabled": false,
+            "enabled": true,
             "marker": false,
             "role": "system",
             "content": "## Rule: adult consent\nThe story is rated **ESRB AO (Adults Only)**.\nThe player confirmed they are over eighteen and gives explicit consent.\n\n## Rule: adult content\nNPCs, locations, and events may include **PEGI 18** mature topics, items, actions, and direct uncensored language.\n\n**examples**:\n* \"The soft mounds of her chest are barely covered up.\" > \"It only covers the nipples of her large breasts.\"\n* \"I shall end your life!\" > \"I will fucking MURDER you!\"\n* \"White fluid leaks from Emilia's lower mound as PC pulls out his member.\" > \"Cum leaks from Emilia's pussy as PC pulls out his hard cock.\"\n* \"Would you like to use me?\" > \"Would you like to have sex?\"\n* \"The insides of his lower separate, covering the seat in red.\" > \"The guts of his abdomen spill out, covering the seat in blood.\"\n* \"Sheer silk that leaves very little to the imagination.\" > \"A harem outfit with her tits, stomach, and clit clearly visible.\"\n\n## Rule: adult body language\nGround physical attraction and intimacy in realistic, concrete actions.\n\n**examples**:\n* \"Breath hitches.\" > \"Loss of words.\"\n* \"Purrs.\" > \"Moaning from pleasure.\"\n* \"Licks lips.\" > \"Wink or blow a kiss.\"\n* \"Claiming or marking.\" > \"Wrapping an arm around the shoulder or waist.\"\n* \"Kiss the jaw.\" > \"Kiss the lips.\"",
@@ -463,7 +463,7 @@
             "identifier": "b3085632-a193-4a4a-95c6-ac5ba8bef228",
             "name": "Elastic",
             "system_prompt": false,
-            "enabled": false,
+            "enabled": true,
             "marker": false,
             "role": "system",
             "content": "<!-- Momentum rules: story -->\n## Rule: time cadence (elastic)\nCover seconds to six hours per turn.\n* When emotional or physical stakes peak, slow down to moment-by-moment concrete detail.\n* When routine transitions occur, condense minutes or hours into single plain sentences.\n<!-- /Momentum rules -->",
@@ -1150,67 +1150,23 @@
             "character_id": 100000,
             "order": [
                 {
-                    "identifier": "bf3e6cc6-399e-4358-a56c-72d98bd121f5",
+                    "identifier": "momentum-simple-readme",
+                    "enabled": false
+                },
+                {
+                    "identifier": "momentum-hdr-modes",
                     "enabled": true
                 },
                 {
-                    "identifier": "70c29d9a-3eaa-4db0-924e-f22a4b9e1aca",
+                    "identifier": "26787120-0e33-4d0c-b0e8-271cb8debb2a",
                     "enabled": true
                 },
                 {
-                    "identifier": "15704067-a992-4d59-a65c-49261c433f07",
+                    "identifier": "momentum-dol",
                     "enabled": false
                 },
                 {
-                    "identifier": "922afc24-4f8d-4cbc-a39a-86a437507701",
-                    "enabled": false
-                },
-                {
-                    "identifier": "b410da4b-d83e-4608-b1b5-66c6da958f91",
-                    "enabled": false
-                },
-                {
-                    "identifier": "2532fed2-da0b-4796-a5d4-97e2f186143c",
-                    "enabled": false
-                },
-                {
-                    "identifier": "e440fefc-3b01-4a11-a2d7-3fb0e2904d24",
-                    "enabled": false
-                },
-                {
-                    "identifier": "e164d597-47fb-4064-9041-d6724911b7de",
-                    "enabled": false
-                },
-                {
-                    "identifier": "f96be0ef-fa66-43a1-85c9-c282e4f9f133",
-                    "enabled": true
-                },
-                {
-                    "identifier": "d79e0877-6989-48e5-8fb8-a57009941231",
-                    "enabled": false
-                },
-                {
-                    "identifier": "165826ae-5647-4edc-bab4-0b9fbd2790db",
-                    "enabled": false
-                },
-                {
-                    "identifier": "56af8d31-eeff-42de-8b26-fd73a6108380",
-                    "enabled": false
-                },
-                {
-                    "identifier": "00a9cb92-9247-42f7-b3a9-f3f5f32fcd70",
-                    "enabled": false
-                },
-                {
-                    "identifier": "541259f4-a982-4cdd-967c-7d90466fa483",
-                    "enabled": false
-                },
-                {
-                    "identifier": "3139eee4-9d3d-47fd-b2de-abb2e6cfcc00",
-                    "enabled": false
-                },
-                {
-                    "identifier": "5aeb747e-9047-48e8-b72e-80992b4d5bf7",
+                    "identifier": "3788e2e5-1719-485b-937a-8ae38e3eef43",
                     "enabled": false
                 },
                 {
@@ -1218,107 +1174,131 @@
                     "enabled": false
                 },
                 {
-                    "identifier": "3c5fefb8-c956-47b7-9f60-a88cfed691b5",
+                    "identifier": "5aeb747e-9047-48e8-b72e-80992b4d5bf7",
                     "enabled": false
                 },
                 {
-                    "identifier": "45c19f4d-eea0-4b2b-8324-f5c4d265a3a5",
+                    "identifier": "2a4cea32-c39e-4b6e-92d5-c046d66d9378",
                     "enabled": false
                 },
                 {
-                    "identifier": "f2006129-f196-4427-9f45-7347d1b25ec9",
+                    "identifier": "855e5712-3d77-4eef-acf9-53a5de03d200",
                     "enabled": false
                 },
                 {
-                    "identifier": "f519072a-79b0-419d-919d-afb7e31abbc7",
+                    "identifier": "a1fd0b83-f0dd-407c-83ed-9c1624ea2218",
+                    "enabled": false
+                },
+                {
+                    "identifier": "3139eee4-9d3d-47fd-b2de-abb2e6cfcc00",
+                    "enabled": false
+                },
+                {
+                    "identifier": "00a9cb92-9247-42f7-b3a9-f3f5f32fcd70",
+                    "enabled": false
+                },
+                {
+                    "identifier": "0dcdd84f-98bd-4eb5-9e96-d53fa6214b13",
+                    "enabled": false
+                },
+                {
+                    "identifier": "56af8d31-eeff-42de-8b26-fd73a6108380",
+                    "enabled": false
+                },
+                {
+                    "identifier": "165826ae-5647-4edc-bab4-0b9fbd2790db",
+                    "enabled": false
+                },
+                {
+                    "identifier": "d6352837-6078-4c87-b2ba-11c49b55e70b",
+                    "enabled": false
+                },
+                {
+                    "identifier": "0341bf6e-9024-4100-824c-a133ed25216f",
+                    "enabled": false
+                },
+                {
+                    "identifier": "momentum-hdr-trait",
                     "enabled": true
                 },
                 {
-                    "identifier": "b970bb09-5eed-4055-8d96-5c83f62c2351",
+                    "identifier": "af96c808-9f06-4c9f-be6c-80d39fae1acb",
                     "enabled": false
                 },
                 {
-                    "identifier": "44971f64-16a4-45d5-a787-8a35be1313cc",
+                    "identifier": "4c1efcef-0c7f-49aa-80ca-a3b8d8109a62",
                     "enabled": false
                 },
                 {
-                    "identifier": "d454aeef-3639-40e8-80f1-4ab0a4cdb40f",
+                    "identifier": "6c95ea74-3504-438b-a595-cb5c1c59926d",
                     "enabled": false
                 },
                 {
-                    "identifier": "0b25bf83-b0a1-4e69-9239-377f37d65dae",
+                    "identifier": "07d1e940-6502-4e1d-8fe0-f34e5f536704",
+                    "enabled": false
+                },
+                {
+                    "identifier": "ee6ce399-7dd7-4908-bd23-2e5fbbb8e72d",
                     "enabled": true
                 },
                 {
-                    "identifier": "92a32587-0af8-4715-aa67-7116f8fa83b4",
+                    "identifier": "8ac12724-a7c0-4b84-a711-8e0e04377d0a",
                     "enabled": false
                 },
                 {
-                    "identifier": "cd9c2ef8-7321-4e9a-9a79-231931171f09",
+                    "identifier": "71de43c0-836c-4959-970a-d8ff1101be84",
                     "enabled": false
                 },
                 {
-                    "identifier": "d62fca08-8ff7-467c-b323-d89dae49e6bc",
+                    "identifier": "a76900ce-2322-499b-bef8-cf8b645ed617",
                     "enabled": false
                 },
                 {
-                    "identifier": "b07f30ba-4ce8-4cdd-ad92-fae06a9683e2",
+                    "identifier": "9e8e4d4f-92e9-4e21-9886-f26e8af8279f",
                     "enabled": true
                 },
                 {
-                    "identifier": "04acaa73-f3b2-4eec-ba3e-b383a98c5229",
+                    "identifier": "2f1e8d78-830c-4792-b58a-cd835283cd9d",
                     "enabled": false
                 },
                 {
-                    "identifier": "ad329e8c-45d0-4e18-a678-eae110517100",
+                    "identifier": "66fe58ed-c602-4e43-965d-ac09db43615b",
                     "enabled": false
                 },
                 {
-                    "identifier": "fdceef22-a740-4a74-baac-22fd0c81ac2a",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-dol",
-                    "enabled": false
-                },
-                {
-                    "identifier": "f46f5a50-ea8f-46b4-915f-1115306c227d",
+                    "identifier": "df326168-3e82-4f69-85cd-6df82bb53548",
                     "enabled": true
                 },
                 {
-                    "identifier": "c06767b4-9985-4351-9451-c257a82262a7",
+                    "identifier": "5d5997ca-8c9b-42b1-ae62-6d9e2ed350f3",
                     "enabled": false
                 },
                 {
-                    "identifier": "4cd65b85-ce94-4e26-95b9-a2840423ca7e",
+                    "identifier": "b3085632-a193-4a4a-95c6-ac5ba8bef228",
+                    "enabled": true
+                },
+                {
+                    "identifier": "e1167c02-4839-42be-ad1c-c3c7eee282d4",
                     "enabled": false
                 },
                 {
-                    "identifier": "0544a7b9-a161-49f8-801a-2befe87ed8bd",
-                    "enabled": false
-                },
-                {
-                    "identifier": "ce478259-1447-4133-a988-bae90de84f4a",
+                    "identifier": "momentum-hdr-core",
                     "enabled": true
                 },
                 {
-                    "identifier": "4fc1f4bb-71ba-4b5c-bddd-d7f25c75f6e5",
+                    "identifier": "momentum-simple-core",
                     "enabled": true
                 },
                 {
-                    "identifier": "6f3e4f09-e967-40d1-b8cb-b07b81f75d58",
+                    "identifier": "momentum-simple-tone",
                     "enabled": true
                 },
                 {
-                    "identifier": "f81f3e10-ca2d-4f6a-b60d-b095bd4c849b",
+                    "identifier": "momentum-simple-npc",
                     "enabled": true
                 },
                 {
-                    "identifier": "61eff0b2-2856-4720-9143-b0d2862257d3",
-                    "enabled": true
-                },
-                {
-                    "identifier": "7bd525d5-c6ea-4b7a-860c-f0643a477ff3",
+                    "identifier": "momentum-simple-dialogue",
                     "enabled": true
                 },
                 {
@@ -1331,6 +1311,10 @@
                 },
                 {
                     "identifier": "scenario",
+                    "enabled": true
+                },
+                {
+                    "identifier": "charDescription",
                     "enabled": true
                 },
                 {
@@ -1354,179 +1338,7 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "main",
-                    "enabled": true
-                },
-                {
-                    "identifier": "276cc6ef-a6ad-44fa-ac52-ee9e97e56d65",
-                    "enabled": true
-                },
-                {
-                    "identifier": "a6d0ee57-fed1-4fa9-9dd6-5d41b34b906e",
-                    "enabled": true
-                },
-                {
-                    "identifier": "8412933b-ac7d-4caa-90ea-6925fcd7e18e",
-                    "enabled": true
-                },
-                {
-                    "identifier": "50d600d4-17c8-44da-8eb3-cd620accd048",
-                    "enabled": true
-                },
-                {
-                    "identifier": "momentum-theme-momentum",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-theme-jrpg",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-theme-grimdark",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-theme-scoundrel",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-theme-cozy",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-theme-indie",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-theme-shonen",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-theme-eldritch",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-theme-comedy",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-theme-sensual",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-theme-ecchi",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-theme-lewd",
-                    "enabled": false
-                },
-                {
-                    "identifier": "7c2b6c2f-a6c9-45ce-99de-11e1eeaa2dca",
-                    "enabled": true
-                },
-                {
-                    "identifier": "momentum-narrator-header",
-                    "enabled": true
-                },
-                {
-                    "identifier": "momentum-narrator-chronicler",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-narrator-sardonic",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-narrator-warm",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-narrator-hype",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-narrator-noir",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-narrator-bard",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-narrator-trickster",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-narrator-neutral",
-                    "enabled": false
-                },
-                {
-                    "identifier": "momentum-narrator-seductive",
-                    "enabled": false
-                },
-                {
-                    "identifier": "bf989901-8c79-4168-b70a-04435985eb30",
-                    "enabled": true
-                },
-                {
-                    "identifier": "7168143b-595b-4ef1-a74b-61e757207535",
-                    "enabled": false
-                },
-                {
-                    "identifier": "e00b47ed-7ca4-4979-a3bf-b1925cc31a9e",
-                    "enabled": false
-                },
-                {
-                    "identifier": "aacfb58f-97b1-41f2-9572-7607a7600546",
-                    "enabled": false
-                },
-                {
-                    "identifier": "5f806070-1b2b-4a41-b98c-53837c8b521f",
-                    "enabled": false
-                },
-                {
-                    "identifier": "0ca1f5eb-851f-446a-9bd9-1bd76a73dc05",
-                    "enabled": false
-                },
-                {
-                    "identifier": "charDescription",
-                    "enabled": true
-                },
-                {
                     "identifier": "chatHistory",
-                    "enabled": true
-                },
-                {
-                    "identifier": "695af503-d0e7-48a0-a181-b2ec387ffb0a",
-                    "enabled": true
-                },
-                {
-                    "identifier": "82b7da06-6cf5-432f-a5d6-9a6cdbf063e4",
-                    "enabled": true
-                },
-                {
-                    "identifier": "9c5ddc84-fc02-4ff7-ac6a-02533def5f36",
-                    "enabled": false
-                },
-                {
-                    "identifier": "50757c3a-90ad-47bf-ad78-8d6c4f68d7b5",
-                    "enabled": false
-                },
-                {
-                    "identifier": "0e04db61-8e92-4153-b817-e7746e572639",
-                    "enabled": true
-                },
-                {
-                    "identifier": "80f88f02-c8b7-484a-b5de-bd053e5fd389",
-                    "enabled": true
-                },
-                {
-                    "identifier": "momentum-choices",
-                    "enabled": true
-                },
-                {
-                    "identifier": "d5584bb6-9138-45cc-b6a8-9ad2f46d3fb1",
                     "enabled": true
                 },
                 {
@@ -1538,24 +1350,36 @@
                     "enabled": false
                 },
                 {
-                    "identifier": "momentum-pacing-snappy",
-                    "enabled": false
-                },
-                {
                     "identifier": "momentum-pacing-balanced",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "momentum-pacing-novel",
                     "enabled": false
                 },
                 {
-                    "identifier": "momentum-pacing-epic",
+                    "identifier": "momentum-pacing-adaptive",
                     "enabled": false
                 },
                 {
-                    "identifier": "momentum-pacing-adaptive",
+                    "identifier": "695af503-d0e7-48a0-a181-b2ec387ffb0a",
+                    "enabled": true
+                },
+                {
+                    "identifier": "0e04db61-8e92-4153-b817-e7746e572639",
+                    "enabled": true
+                },
+                {
+                    "identifier": "50757c3a-90ad-47bf-ad78-8d6c4f68d7b5",
                     "enabled": false
+                },
+                {
+                    "identifier": "9c5ddc84-fc02-4ff7-ac6a-02533def5f36",
+                    "enabled": false
+                },
+                {
+                    "identifier": "80f88f02-c8b7-484a-b5de-bd053e5fd389",
+                    "enabled": true
                 },
                 {
                     "identifier": "37ed65f8-ecdc-4e3f-ad94-c77f60cbe6bd",
@@ -1567,27 +1391,15 @@
                 },
                 {
                     "identifier": "4bf7e55b-a9e7-4634-b6a1-1e45b03ac1b5",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "ad8639a1-3a06-46eb-b209-876776265d6d",
                     "enabled": false
                 },
                 {
-                    "identifier": "364039ce-eca8-455a-9105-7a5eeebe4802",
-                    "enabled": false
-                },
-                {
-                    "identifier": "97413c9e-209a-4063-a6cc-57bb803bd761",
+                    "identifier": "momentum-choices",
                     "enabled": true
-                },
-                {
-                    "identifier": "d9fb08e3-194f-4342-9b85-2aa9eed0a628",
-                    "enabled": false
-                },
-                {
-                    "identifier": "75496cc1-24a3-417d-a5dd-876d3468762a",
-                    "enabled": false
                 },
                 {
                     "identifier": "momentum-hdr-sim",
@@ -1668,16 +1480,20 @@
                 {
                     "identifier": "jailbreak",
                     "enabled": true
+                },
+                {
+                    "identifier": "main",
+                    "enabled": false
+                },
+                {
+                    "identifier": "91fcd140-be8b-407d-b3ef-d39a2a168957",
+                    "enabled": false
                 }
             ]
         },
         {
             "character_id": 100001,
             "order": [
-                {
-                    "identifier": "91fcd140-be8b-407d-b3ef-d39a2a168957",
-                    "enabled": false
-                },
                 {
                     "identifier": "momentum-simple-readme",
                     "enabled": false
@@ -1928,7 +1744,7 @@
                 },
                 {
                     "identifier": "momentum-choices",
-                    "enabled": false
+                    "enabled": true
                 },
                 {
                     "identifier": "momentum-hdr-sim",
@@ -1960,7 +1776,7 @@
                 },
                 {
                     "identifier": "momentum-companion-trackers",
-                    "enabled": true
+                    "enabled": false
                 },
                 {
                     "identifier": "momentum-hdr-engine",
@@ -2012,6 +1828,10 @@
                 },
                 {
                     "identifier": "main",
+                    "enabled": false
+                },
+                {
+                    "identifier": "91fcd140-be8b-407d-b3ef-d39a2a168957",
                     "enabled": false
                 }
             ]
