@@ -32,7 +32,7 @@
             "enabled": false,
             "marker": false,
             "role": "system",
-            "content": "# Momentum RPG (Simple)\nTurn-based open-world text RPG powered by Momentum Companion, built around a single cohesive theme inspired by *Shin Megami Tensei III: Nocturne*.\n\n## Note on Tone (Read First!)\nMomentum RPG (Simple) uses **direct, plain, minimalist prose** with **unyielding character integrity** and **weird, wacky side characters** coexisting alongside stark, consequential stakes in the character card's setting.\n\nInstead of dozens of tone, narrator, and addon toggles, the theme is baked in. At most, pick your **Response Length**, **Narrative Mode**, and **POV** below—and keep **---⚔️ Momentum RPG & Companion---** enabled for combat, progression, and trackers.",
+            "content": "# Momentum RPG (Simple)\nTurn-based open-world text RPG powered by Momentum Companion, built around a single cohesive theme inspired by *Shin Megami Tensei*.\n\n## Note on Tone (Read First!)\nMomentum RPG (Simple) uses **direct, plain, minimalist prose** with **unyielding character integrity** and **weird, wacky side characters** coexisting alongside stark, consequential stakes in the character card's setting.\n\nInstead of dozens of tone, narrator, and addon toggles, the theme is baked in. At most, pick your **Response Length**, **Narrative Mode**, and **POV** below—and keep **---⚔️ Momentum RPG & Companion---** enabled for combat, progression, and trackers.",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
